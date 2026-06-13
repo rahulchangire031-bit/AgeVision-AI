@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-bgStart to-bgEnd text-white min-h-screen antialiased;
+    color-scheme: dark;
+  }
+}
+
+.glass-card {
+  @apply bg-cardBg backdrop-blur-lg border border-cardBorder rounded-2xl shadow-xl transition-all duration-300;
+}
+
+.neon-glow {
+  box-shadow: 0 0 15px 2px rgba(0, 229, 153, 0.4);
+}
+
+.neon-border {
+  border-color: rgba(0, 229, 153, 0.6);
+}
